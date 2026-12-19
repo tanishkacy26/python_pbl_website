@@ -170,13 +170,3 @@ if st.session_state.history:
     st.dataframe(history_data, use_container_width=True, hide_index=True)
 else:
   st.info("Paste a link above or click an example to see its risk meter.")
-```[cite: 1]
-
----
-
-### 3. Your exact `requirements.txt`
-
-Since all 4 of your friend's files only use Python's built-in standard library (`math`, `re`, `difflib`, `urllib.parse`), your `requirements.txt` only needs **one single line**[cite: 1, 2, 3, 4]:
-
-```text
-streamlit
